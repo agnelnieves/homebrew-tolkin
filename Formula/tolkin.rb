@@ -6,36 +6,36 @@
 # a template. The zeroed sha256 values will not pass `brew install`; that
 # is intentional for a staged template.
 #
-# livecheck enabled 2026-06-11: the first public release (v0.14.0)
+# livecheck enabled 2026-06-11: the first public release (v0.15.0)
 # exists on GitHub Releases, so Homebrew can track new versions.
 
 class Tolkin < Formula
   desc "Privacy-first AI token analyzer for agent workflows"
   homepage "https://github.com/agnelnieves/tolkin"
-  version "0.14.0"
+  version "0.15.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.14.0/tolkin-v0.14.0-darwin-arm64.tar.gz"
-      sha256 "65ca9a0e7395edd272cd53bff2ec4542a027743bb3601d587662299bc9f105ec"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.0/tolkin-v0.15.0-darwin-arm64.tar.gz"
+      sha256 "d2c6347cdb619cbd97dbff1505ecb44bd156be3f18e682123e53f14e2a11577b"
     end
 
     on_intel do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.14.0/tolkin-v0.14.0-darwin-x64.tar.gz"
-      sha256 "8f2df9f48b5c534ac7f15e3c4e2aaeaf85e9b9cd06f6b851c58635f5140d9a4b"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.0/tolkin-v0.15.0-darwin-x64.tar.gz"
+      sha256 "35f437ca8a10a3eace55dd3c3a041568a952f02cca5d96ee1fbedbab8af1b35a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.14.0/tolkin-v0.14.0-linux-arm64.tar.gz"
-      sha256 "d58e628f8f30c020605a7f42e80d8430210ce131624789cb84e4bd81db820cab"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.0/tolkin-v0.15.0-linux-arm64.tar.gz"
+      sha256 "5509099df4bed2201f592ae53adc184b032a6a193ed1c978f9d8191bde27e4b5"
     end
 
     on_intel do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.14.0/tolkin-v0.14.0-linux-x64.tar.gz"
-      sha256 "1baeaa795a25f21575604f1d45d6ad93f6c0164f9c1102b4b3ea3dde74735840"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.0/tolkin-v0.15.0-linux-x64.tar.gz"
+      sha256 "e1bf825bb326392322ec757ece766d99e8ed38284c8ef5afdf193774571dfeac"
     end
   end
 
