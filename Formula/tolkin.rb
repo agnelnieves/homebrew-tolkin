@@ -6,36 +6,36 @@
 # a template. The zeroed sha256 values will not pass `brew install`; that
 # is intentional for a staged template.
 #
-# livecheck is commented out until the first public release of
-# agnelnieves/tolkin exists on GitHub Releases. Enable it then.
+# livecheck enabled 2026-06-11: the first public release (v0.13.0)
+# exists on GitHub Releases, so Homebrew can track new versions.
 
 class Tolkin < Formula
   desc "Privacy-first AI token analyzer for agent workflows"
   homepage "https://github.com/agnelnieves/tolkin"
-  version "0.12.0"
+  version "0.13.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.12.0/tolkin-v0.12.0-darwin-arm64.tar.gz"
-      sha256 "3a074b9cea7ab87d00062f4f1a1765b84ea5fbefc6d242a965cb2170911fc811"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.13.0/tolkin-v0.13.0-darwin-arm64.tar.gz"
+      sha256 "341d52dba5471a65ec57b8e0b1412426662a3783c2968448bdc1e32f83ce039c"
     end
 
     on_intel do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.12.0/tolkin-v0.12.0-darwin-x64.tar.gz"
-      sha256 "30e91f18133a8d570d925e2f3cd12bda69f1cc2de04d4d8ebf65c9d4549a6f7f"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.13.0/tolkin-v0.13.0-darwin-x64.tar.gz"
+      sha256 "9ce86a366caf98ca29d7e2c85284eeb0d16cd229b83ae922a5003a8f28e49b23"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.12.0/tolkin-v0.12.0-linux-arm64.tar.gz"
-      sha256 "52395d6d21399c74dd8e0445e5f9d570c17edd07db66adbd7aa23f0ff720fca4"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.13.0/tolkin-v0.13.0-linux-arm64.tar.gz"
+      sha256 "6821e5c7a7dbd24d376cbd018542f6dafde333a032353b110e5e4a9a0505be0f"
     end
 
     on_intel do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.12.0/tolkin-v0.12.0-linux-x64.tar.gz"
-      sha256 "a67ad5b52f8ef2e5dcb92c8f341b35da094be12ef248f59af54838d6cd64f47c"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.13.0/tolkin-v0.13.0-linux-x64.tar.gz"
+      sha256 "fb06e5d26c7ed0f26014cc82bd87edfa88dfef7b4cb769e31e0732ac0413771f"
     end
   end
 
