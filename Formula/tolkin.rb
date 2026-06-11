@@ -47,11 +47,8 @@ class Tolkin < Formula
     assert_match version.to_s, shell_output("#{bin}/tolkin --version")
   end
 
-  # livecheck do
-  #   url :stable
-  #   strategy :github_latest
-  # end
-  # Enable the livecheck block above after the first release exists at
-  # https://github.com/agnelnieves/tolkin/releases so Homebrew can track
-  # new versions automatically.
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
 end
