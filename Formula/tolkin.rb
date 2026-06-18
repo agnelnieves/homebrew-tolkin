@@ -12,30 +12,30 @@
 class Tolkin < Formula
   desc "Privacy-first AI token analyzer for agent workflows"
   homepage "https://github.com/agnelnieves/tolkin"
-  version "0.15.1"
+  version "0.15.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.1/tolkin-v0.15.1-darwin-arm64.tar.gz"
-      sha256 "75ed29ec665261582a459b3894112d03aa629c5cbc15cc878fd97587a453c067"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.3/tolkin-v0.15.3-darwin-arm64.tar.gz"
+      sha256 "9105724e82d677c393b3a66c56e2170834a0c95be7b393b37fc57c90d6b67d26"
     end
 
     on_intel do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.1/tolkin-v0.15.1-darwin-x64.tar.gz"
-      sha256 "e063527f5fd226afda5d7941ef82a244341b8b607df2a6d748450fa233e4a154"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.3/tolkin-v0.15.3-darwin-x64.tar.gz"
+      sha256 "c1f4e5659698593b018b317781df7a5169645fa2454b30b818f353e61f368517"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.1/tolkin-v0.15.1-linux-arm64.tar.gz"
-      sha256 "936a45d883222d4cc59b7d11f2c115351d3f1ebee1524f4f9a2b31a26e24864d"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.3/tolkin-v0.15.3-linux-arm64.tar.gz"
+      sha256 "fe4d962cb4d01b87594e06df5251c1ffb4e13800c4c16a0c424f7f887b781a50"
     end
 
     on_intel do
-      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.1/tolkin-v0.15.1-linux-x64.tar.gz"
-      sha256 "d2596240966128ca3ef8b70f5d1f6eaa116f871be29ca031b19ea78b41b7eb7c"
+      url "https://github.com/agnelnieves/tolkin/releases/download/v0.15.3/tolkin-v0.15.3-linux-x64.tar.gz"
+      sha256 "7c15e57345ca917fa89da3a8612ff7edec5fa8a7d4c2829037b3de94daab0dd8"
     end
   end
 
